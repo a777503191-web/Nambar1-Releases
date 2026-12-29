@@ -1,11 +1,11 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "bundleUrl": "https://my-jam-pro.github.io/dist.zip",
   "customerBundleUrl": "https://github.com/my-jam-pro/my-jam-pro.github.io/releases/latest/download/dist-store-pro.zip",
   "forceFullInstall": false,
-  "releaseNotes": "الإصدار 1.2.4 (تحديث هوائي فوري OTA) — إصلاح خطأ شاشة الزبائن (Smartphone)، تفعيل شارة التحقق من التحديث الهوائي المباشر على واجهة تسجيل الدخول، وتحسين سرعة تحميل التطبيق والواجهة.",
+  "releaseNotes": "الإصدار 1.2.5 (تحديث هوائي OTA) — إصلاح أخطاء /api/health، وحماية إشعارات Firebase على الأندرويد، وإضافة isCustomerAppVariant، وإزالة شارة الإصدار من شاشة الدخول، وحذف جميع الأخطاء القديمة التي تم إصلاحها تلقائياً.",
   "apkUrl": "https://github.com/my-jam-pro/my-jam-pro.github.io/releases/latest/download/Jam-Store.apk",
   "customerApkUrl": "https://github.com/my-jam-pro/my-jam-pro.github.io/releases/latest/download/Store-Pro.apk",
   "exeUrl": "https://github.com/my-jam-pro/my-jam-pro.github.io/releases/latest/download/Jam-Store-Setup.exe",
-  "updatedAt": "2026-12-29T21:52:00.818Z"
+  "updatedAt": "2026-12-29T22:52:05.457Z"
 }
